@@ -10,18 +10,34 @@
 | id                  |
 | name                |
 | tier                |
-| frame               |
-| power_core          |
-| thrusters           |
-| armor               |
-| computer            |
-| countermeasures     |
-| drift_engine        |
-| ablative_armor      |
-| crew_quarters       |
-| expansion_bays      |
-| fortified_hull      |
-| reinforced_bulkhead |
-| security            |
-| sensors             |
-| shields             |
+| frame_id            |
+| armor_id            |
+| computer_id         |
+| crew_quarters_id    |
+| countermeasures_id  |
+| drift_engine_id     |
+| power_core_id       |
+| thrusters_id        |
+| crew_quarters_id    |
+| security_id         |
+| sensors_id          |
+| shields_id          |
+
+* has_many expansion_bays
+* has_many weapon_mounts
+
+## `weapon_mount`
+| column      |
+|-------------|
+| id          |
+| starship_id |
+| arc         |
+| mount_id    |
+| weapon_id   |
+
+## `expansion_bay`
+| column           |
+|------------------|
+| id               |
+| starship_id      |
+| expansion_bay_id |
