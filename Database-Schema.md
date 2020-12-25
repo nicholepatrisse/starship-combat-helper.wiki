@@ -41,3 +41,9 @@
 | id               |
 | starship_id      |
 | expansion_bay_id |
+
+## `frame`
+| column           |
+|------------------|
+| id               |
+| size             |
