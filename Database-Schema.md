@@ -10,21 +10,11 @@
 | id                  |
 | name                |
 | tier                |
-| frame_id            |
-| armor_id            |
-| computer_id         |
-| crew_quarters_id    |
-| countermeasures_id  |
-| drift_engine_id     |
-| power_core_id       |
-| thrusters_id        |
-| crew_quarters_id    |
-| security_id         |
-| sensors_id          |
-| shields_id          |
 
 * has_many expansion_bays
 * has_many weapon_mounts
+* has_one drift_engine
+* etc
 
 ## `weapon_mount`
 | column      |
