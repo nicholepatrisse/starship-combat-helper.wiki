@@ -47,3 +47,82 @@
 |------------------|
 | id               |
 | size             |
+| maneuverability  |
+| hp               |
+| dt               |
+| ct               |
+| size             |
+| min_crew         |
+| max_crew         |
+| bp_cost          |
+
+* has_many weapon_mounts
+
+## armor
+| column   |
+|----------|
+| id       |
+| name     |
+| ac_bonus |
+| temp_hp  |  
+| bp_cost* |
+
+* Note: bp_cost multiplied by size category
+
+## reinforced_bulkhead
+| column        |
+|---------------|
+| id            |
+| type          |
+| fortification |
+| bp_cost*      |
+
+* Note: multiplied by size category
+
+## fortified_hull
+| column        |
+|---------------|
+| id            |
+| material      |
+| ct_bonus*     |
+| bp_cost*      |
+
+* Note: multiplied by size category
+
+## computer
+| column        |
+|---------------|
+| id            |
+| name          |
+| bonus         |
+| nodes         |
+| pcu           |
+| bp_cost       |
+
+## crew_quarters
+| column        |
+|---------------|
+| id            |
+| name          |
+| bp_cost       |
+
+## defensive_countermeasures
+| column        |
+|---------------|
+| id            |
+| name          |
+| tl_bonus      |
+| pcu           |
+| bp_cost       |
+
+## drift_engine
+| column        |
+|---------------|
+| id            |
+| name          |
+| engine_rating |
+| min_pcu       |
+| max_size      |
+| bp_cost*      |
+
+* Multiplied by size category
